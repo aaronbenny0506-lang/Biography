@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Elena Voss — Marine Biologist & Deep-Sea Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Depth gauge rail: signature element, runs the length of the page -->
+  <div class="depth-rail" aria-hidden="true">
+    <div class="depth-rail__glow"></div>
+  </div>
+
+  <header class="hero" id="top">
+    <p class="hero__eyebrow">Field journal — no. 214</p>
+    <h1 class="hero__name">Dr. Elena&nbsp;Voss</h1>
+    <p class="hero__tagline">Marine biologist. Deep-sea explorer.<br>Chasing the things that make their own light.</p>
+    <p class="hero__depth" data-depth="0 m — SURFACE">0 m — SURFACE</p>
+  </header>
+
+  <main>
+
+    <section class="section about" id="about" data-depth="10 m">
+      <div class="section__label">
+        <span class="section__depth">10 m</span>
+        <span class="section__name">About</span>
+      </div>
+      <div class="section__body">
+        <p class="lede">I study the animals that build their own light — and the reefs that go dark without it.</p>
+        <p>For the last fourteen years I've worked at the boundary where sunlight stops reaching the ocean, documenting bioluminescent life and the pressures pushing it toward collapse. I split my time between research vessels, a submersible pilot's seat, and a desk covered in specimen jars I promise I will eventually catalogue.</p>
+        <p>My work has taken me from the Mariana Trench to the fjords of Norway, always chasing the same question: how does life survive — and even thrive — in total darkness?</p>
+      </div>
+    </section>
+
+    <section class="section log" id="log" data-depth="400 m">
+      <div class="section__label">
+        <span class="section__depth">400 m</span>
+        <span class="section__name">Dive Log</span>
+      </div>
+      <div class="section__body">
+        <ol class="log-list">
+          <li class="log-entry">
+            <span class="log-entry__depth">120 m</span>
+            <div>
+              <h3>First research post, Monterey Bay</h3>
+              <p>Joined a benthic ecology team studying the twilight zone's vertical migration patterns.</p>
+            </div>
+          </li>
+          <li class="log-entry">
+            <span class="log-entry__depth">980 m</span>
+            <div>
+              <h3>Piloted my first submersible dive</h3>
+              <p>Solo descent off the Azores to tag deep-sea siphonophores for a migration study.</p>
+            </div>
+          </li>
+          <li class="log-entry">
+            <span class="log-entry__depth">3,400 m</span>
+            <div>
+              <h3>Co-led the Kermadec bioluminescence survey</h3>
+              <p>Catalogued 40+ light-producing species, six previously undescribed.</p>
+            </div>
+          </li>
+          <li class="log-entry">
+            <span class="log-entry__depth">6,000 m</span>
+            <div>
+              <h3>Mariana Trench expedition</h3>
+              <p>Recorded the deepest confirmed bioluminescent signal to date from an abyssal cusk-eel.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section discoveries" id="discoveries" data-depth="2,200 m">
+      <div class="section__label">
+        <span class="section__depth">2,200 m</span>
+        <span class="section__name">Notable Finds</span>
+      </div>
+      <div class="section__body">
+        <div class="card-grid">
+          <article class="card">
+            <h3>Voss's lanternjaw</h3>
+            <p class="card__meta">Bathysauridae · Kermadec Trench, 2019</p>
+            <p>A previously unrecorded deep-sea fish species with a bioluminescent lure unlike any known relative.</p>
+          </article>
+          <article class="card">
+            <h3>Synchronous jelly blooms</h3>
+            <p class="card__meta">Behavioral study · Norwegian fjords, 2021</p>
+            <p>First documented evidence of coordinated flashing across a comb jelly colony spanning 40 metres.</p>
+          </article>
+          <article class="card">
+            <h3>Cold-seep light mapping</h3>
+            <p class="card__meta">Ongoing survey · Gulf of Mexico</p>
+            <p>Building the first light-emission atlas of a cold-seep ecosystem, three years in progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section expertise" id="expertise" data-depth="5,000 m">
+      <div class="section__label">
+        <span class="section__depth">5,000 m</span>
+        <span class="section__name">Expertise</span>
+      </div>
+      <div class="section__body">
+        <ul class="skill-list">
+          <li><span>Submersible piloting</span><span class="skill-list__bar" style="--fill: 92%"></span></li>
+          <li><span>Bioluminescence research</span><span class="skill-list__bar" style="--fill: 98%"></span></li>
+          <li><span>Deep-sea taxonomy</span><span class="skill-list__bar" style="--fill: 88%"></span></li>
+          <li><span>Expedition logistics</span><span class="skill-list__bar" style="--fill: 75%"></span></li>
+          <li><span>Scientific illustration</span><span class="skill-list__bar" style="--fill: 65%"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" data-depth="11,000 m">
+      <div class="section__label">
+        <span class="section__depth">11,000 m</span>
+        <span class="section__name">Surface Contact</span>
+      </div>
+      <div class="section__body">
+        <p class="lede">Signal takes a moment to travel this far up. I'll always answer.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:elena.voss@example.com">elena.voss@example.com</a></li>
+          <li><a href="#">@evoss.dives</a></li>
+          <li><a href="#">Publications &amp; papers →</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Logged from research vessel <em>Halcyon</em>. Last surfaced 2026.</p>
+  </footer>
+
+</body>
+</html>
